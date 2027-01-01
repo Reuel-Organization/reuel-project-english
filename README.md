@@ -6,7 +6,7 @@ A complete Bible in today's English, translated from the Hebrew, Aramaic and Gre
 >
 > [John 3](books/43-John.md#chapter-3)
 
-**[Start reading](books)** · [Genesis](books/01-Genesis.md) · [Psalms](books/19-Psalms.md) · [John](books/43-John.md) · German sister edition: [reuel-project-german](https://github.com/deveglantin/reuel-project-german)
+**[Start reading](books)** · [Genesis](books/01-Genesis.md) · [Psalms](books/19-Psalms.md) · [John](books/43-John.md) · German sister edition: [reuel-project-german](https://github.com/Reuel-Organization/reuel-project-german)
 
 ## Please know this first
 
@@ -49,13 +49,13 @@ God's name, the four letters YHWH, is written "the LORD", as in most English Bib
 
 ## Found a mistake?
 
-Please [open an issue](https://github.com/deveglantin/reuel-project-english/issues) with the verse, what is wrong and, if you can, why: which original word, which dictionary or which other translation. Suggestions from people who read Hebrew or Greek are especially welcome.
+Please [open an issue](https://github.com/Reuel-Organization/reuel-project-english/issues) with the verse, what is wrong and, if you can, why: which original word, which dictionary or which other translation. Suggestions from people who read Hebrew or Greek are especially welcome.
 
 ## License
 
 © 2026–2027 Reuel Project. The translation and its notes are free under [Creative Commons Attribution-ShareAlike 4.0](LICENSE) (CC BY-SA 4.0). You may copy, print, share, sell and change them, as long as you
 
-1. name the source, for example: "Reuel Project, CC BY-SA 4.0, github.com/deveglantin/reuel-project-english",
+1. name the source, for example: "Reuel Project, CC BY-SA 4.0, github.com/Reuel-Organization/reuel-project-english",
 2. say so if you changed something, and
 3. share your changed version under the same license.
 
