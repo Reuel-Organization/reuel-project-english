@@ -1,0 +1,60 @@
+{
+"id": "NAM",
+"name": "Nahum",
+"language": "en",
+"chapters": [
+{"number": 1, "verses": [
+  {"number": 1, "start": "p", "text": "An oracle about Nineveh. The book of the vision of Nahum of Elkosh.", "notes": ["Nineveh was the capital of the Assyrians, who cruelly oppressed many nations. It fell in 612 BC. “Nahum” means “comfort.”"]},
+  {"number": 2, "start": "q", "text": "The LORD is a jealous and avenging God.\nThe LORD takes vengeance and is full of wrath.\nThe LORD takes vengeance on his foes,\nand he keeps his wrath for his enemies."},
+  {"number": 3, "start": "l", "text": "The LORD is slow to anger and great in power,\nbut the LORD will by no means leave the guilty unpunished.\nHis way is in whirlwind and storm,\nand clouds are the dust of his feet."},
+  {"number": 4, "start": "l", "text": "He rebukes the sea and dries it up,\nand he makes all the rivers run dry.\nBashan and Carmel wither,\nand the blossom of Lebanon withers."},
+  {"number": 5, "start": "l", "text": "Mountains quake before him,\nand the hills melt.\nThe earth heaves before his face,\nthe world and all who live in it."},
+  {"number": 6, "start": "l", "text": "Who can stand before his indignation,\nand who can endure the heat of his anger?\nHis rage is poured out like fire,\nand the rocks are shattered before him."},
+  {"number": 7, "start": "l", "text": "The LORD is good,\na refuge on the day of distress,\nand he knows those who take refuge in him."},
+  {"number": 8, "start": "l", "text": "But with an overflowing flood\nhe will make an end of its place,\nand he will chase his enemies into darkness."},
+  {"number": 9, "start": "q", "text": "What do you plot against the LORD?\nHe will make an end!\nDistress will not rise up twice."},
+  {"number": 10, "start": "l", "text": "For though they are like tangled thorns\nand like drunkards full of their drink,\nthey will be devoured\nlike stubble that is fully dry.", "notes": ["The verse is hard to understand."]},
+  {"number": 11, "start": "l", "text": "From you, Nineveh, came out one\nwho plots evil against the LORD,\none who counsels wickedness.", "notes": ["Probably the king of Assyria, for example Sennacherib, see 2 Kings 18–19."]},
+  {"number": 12, "start": "q", "text": "This is what the LORD says:\n“Though they are at full strength and many,\neven so they will be cut down and be gone.\nThough I have afflicted you, Judah,\nI will afflict you no more.", "god": [[28, 178]]},
+  {"number": 13, "start": "l", "text": "And now I will break his yoke off you\nand tear apart your bonds.”", "god": [[0, 65]]},
+  {"number": 14, "start": "l", "text": "About you, king of Nineveh, the LORD has commanded:\n“No more offspring will be born to your name.\nFrom the house of your gods\nI will cut off carved images and cast images.\nI will prepare your grave,\nfor you are worthless.”", "god": [[52, 222]]},
+  {"number": 15, "start": "q", "text": "Look, on the mountains the feet of the bringer of good news,\nwho proclaims peace!\nCelebrate your feasts, Judah,\nfulfill your vows!\nFor never again will the wicked one pass through you;\nhe is completely cut off.", "notes": ["See Isaiah 52:7. In the Hebrew Bible chapter 2 begins here."]}
+]},
+{"number": 2, "verses": [
+  {"number": 1, "start": "q", "text": "One who scatters has come up against you!\nGuard the fortress,\nwatch the road,\nbrace yourself,\nsummon all your strength!", "notes": ["This mocks Nineveh."]},
+  {"number": 2, "start": "l", "text": "For the LORD restores the splendor of Jacob\nlike the splendor of Israel;\nfor plunderers have plundered them\nand destroyed their branches."},
+  {"number": 3, "start": "q", "text": "The shields of his mighty warriors are red;\nthe men of valor are clothed in scarlet.\nThe steel of the chariots flashes like fire\non the day he prepares himself,\nand the spears are brandished.", "notes": ["Here the army that conquers Nineveh approaches. Literally: “the cypresses,” from whose wood spears were made."]},
+  {"number": 4, "start": "l", "text": "Through the streets the chariots race madly;\nthey rush back and forth across the squares.\nThey look like torches;\nthey dart like lightning."},
+  {"number": 5, "start": "l", "text": "He remembers his nobles;\nthey stumble as they go.\nThey hurry to its wall,\nand the protective cover is set up.", "notes": ["Under a protective cover soldiers attacked the wall of a city."]},
+  {"number": 6, "start": "l", "text": "The gates of the rivers are opened,\nand the palace collapses."},
+  {"number": 7, "start": "l", "text": "It is decreed:\nshe is stripped, she is carried away,\nand her maids moan like the sound of doves\nand beat on their breasts."},
+  {"number": 8, "start": "l", "text": "Nineveh was like a pool of water\nthroughout her days.\nBut now they are fleeing.\n“Stop! Stop!”\nBut no one turns back."},
+  {"number": 9, "start": "l", "text": "Plunder the silver, plunder the gold!\nThere is no end to the treasure,\nan abundance of every precious thing."},
+  {"number": 10, "start": "l", "text": "Emptiness, desolation, and ruin!\nHearts melt and knees give way.\nAnguish is in all loins,\nand all faces are flushed.", "notes": ["Or: “all faces turn pale,” see Joel 2:6."]},
+  {"number": 11, "start": "q", "text": "Where now is the den of the lions,\nthe feeding place of the young lions,\nwhere the lion went about with the lioness,\nwhere the lion’s cub was, with no one to disturb them?", "notes": ["The lion is a picture of Assyria, which plundered other nations."]},
+  {"number": 12, "start": "l", "text": "The lion tore enough for his cubs\nand strangled for his lionesses.\nHe filled his lairs with prey\nand his dens with torn flesh."},
+  {"number": 13, "start": "l", "text": "“Look, I am against you,” declares the LORD of Armies.\n“I will burn your chariots in smoke,\nand the sword will devour your young lions.\nI will cut off your prey from the earth,\nand the voice of your messengers\nwill no longer be heard.”", "god": [[0, 25], [55, 235]]}
+]},
+{"number": 3, "verses": [
+  {"number": 1, "start": "q", "text": "Woe to the city of blood!\nAll of it is full of lies and violence;\nthe plunder never stops!"},
+  {"number": 2, "start": "l", "text": "The crack of whips, the sound of rattling wheels,\ngalloping horses and jolting chariots!"},
+  {"number": 3, "start": "l", "text": "Horsemen charging, swords flashing,\nspears glittering!\nMany slain, heaps of corpses,\nand no end to the bodies;\nthey stumble over the bodies!"},
+  {"number": 4, "start": "l", "text": "And all this because of the many acts of prostitution of the prostitute,\nthe charming beauty, the mistress of sorceries,\nwho sells nations by her prostitution\nand clans by her sorceries.", "notes": ["Nineveh is pictured as a woman who attracts others with false friendship and then exploits them."]},
+  {"number": 5, "start": "l", "text": "“Look, I am against you,” declares the LORD of Armies.\n“I will lift your skirts over your face,\nand I will show nations your nakedness\nand kingdoms your shame.", "god": [[0, 25], [55, 159]]},
+  {"number": 6, "start": "l", "text": "I will throw filth at you and treat you with contempt\nand make you a spectacle.", "god": [[0, 79]]},
+  {"number": 7, "start": "l", "text": "And it will be that all who see you\nwill flee from you and say,\n‘Nineveh is devastated! Who will grieve for her?’\nWhere shall I look for comforters for you?”", "god": [[0, 157]]},
+  {"number": 8, "start": "q", "text": "Are you better than No-amon,\nwhich sat by the branches of the Nile,\nwith water all around her,\nwhose rampart was the sea,\nwhose wall was water?", "notes": ["The Egyptian city of Thebes, which the Assyrians themselves had conquered in 663 BC."]},
+  {"number": 9, "start": "l", "text": "Cush was her strength, and Egypt, without end!\nPut and the Libyans were among her helpers."},
+  {"number": 10, "start": "l", "text": "Yet she too went into exile,\ninto captivity.\nHer little children too were dashed to pieces\nat the corner of every street.\nFor her honored men they cast lots,\nand all her great men were bound in chains."},
+  {"number": 11, "start": "l", "text": "You too will be drunk; you will go into hiding;\nyou too will seek refuge from the enemy."},
+  {"number": 12, "start": "l", "text": "All your fortresses are fig trees\nwith first ripe figs:\nif they are shaken,\nthey fall into the mouth of the eater."},
+  {"number": 13, "start": "l", "text": "Look, your troops in your midst are like women.\nThe gates of your land stand wide open\nto your enemies.\nFire devours the bars of your gates."},
+  {"number": 14, "start": "l", "text": "Draw water for yourself for the siege!\nStrengthen your fortresses!\nGo into the clay and tread the mortar!\nTake hold of the brick mold!"},
+  {"number": 15, "start": "l", "text": "There the fire will devour you,\nthe sword will cut you off;\nit will devour you like the hopping locust.\nMultiply like the hopping locusts,\nmultiply like the swarming locusts!", "notes": ["For the names of the locusts see Joel 1:4."]},
+  {"number": 16, "start": "l", "text": "You have multiplied your traders\nmore than the stars of the heavens.\nThe hopping locust sheds its skin and flies away."},
+  {"number": 17, "start": "l", "text": "Your guards are like locusts,\nyour officials like a swarm of grasshoppers\nthat settle on the walls on a cold day.\nWhen the sun rises, they fly away,\nand no one knows the place where they are."},
+  {"number": 18, "start": "l", "text": "Your shepherds are asleep, king of Assyria;\nyour nobles lie down.\nYour people are scattered on the mountains,\nwith no one to gather them."},
+  {"number": 19, "start": "l", "text": "There is no relief for your fracture;\nyour wound is severe.\nAll who hear the news about you\nclap their hands over you.\nFor upon whom has your evil not\npassed continually?"}
+]}
+]
+}

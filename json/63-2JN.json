@@ -1,0 +1,22 @@
+{
+"id": "2JN",
+"name": "2 John",
+"language": "en",
+"chapters": [
+{"number": 1, "verses": [
+  {"number": 1, "start": "p", "text": "The elder, to the chosen lady and her children, whom I love in truth, and not only I but also all who know the truth,", "notes": ["The “lady” and her “children” are probably a church. According to old tradition “the elder” is John."]},
+  {"number": 2, "start": "", "text": "because of the truth that remains in us and will be with us forever:"},
+  {"number": 3, "start": "", "text": "Grace, mercy, and peace will be with you from God the Father and from the Lord Jesus Christ, the Son of the Father, in truth and love.", "notes": ["Many old manuscripts have “with us.”"]},
+  {"number": 4, "start": "p", "text": "I rejoiced greatly that I have found some of your children walking in truth, just as we received a commandment from the Father."},
+  {"number": 5, "start": "", "text": "And now I ask you, lady, not as though I were writing you a new commandment, but the one that we have had from the beginning: that we should love one another."},
+  {"number": 6, "start": "", "text": "And this is love: that we walk according to his commandments. This is the commandment, just as you have heard it from the beginning: that you should walk in it."},
+  {"number": 7, "start": "p", "text": "For many deceivers have gone out into the world, those who do not confess that Jesus Christ is coming in the flesh. This is the deceiver and the antichrist."},
+  {"number": 8, "start": "", "text": "Watch yourselves so that we do not lose what we have worked for but receive a full reward!", "notes": ["The oldest manuscripts have “you” instead of “we.”"]},
+  {"number": 9, "start": "", "text": "Everyone who goes too far and does not remain in the teaching of Christ does not have God. Whoever remains in the teaching of Christ, that one has both the Father and the Son."},
+  {"number": 10, "start": "", "text": "If anyone comes to you and does not bring this teaching, do not receive him into your house, and do not give him a greeting!", "notes": ["At that time the house was also the place of worship. This is about teachers who denied Jesus, not about every guest."]},
+  {"number": 11, "start": "", "text": "For whoever gives him a greeting shares in his evil works."},
+  {"number": 12, "start": "p", "text": "Though I have much to write to you, I did not want to do it with paper and ink. Instead I hope to come to you and to talk face to face, so that our joy may be complete."},
+  {"number": 13, "start": "", "text": "The children of your chosen sister greet you. Amen."}
+]}
+]
+}

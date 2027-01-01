@@ -1,0 +1,30 @@
+{
+"id": "OBA",
+"name": "Obadiah",
+"language": "en",
+"chapters": [
+{"number": 1, "verses": [
+  {"number": 1, "start": "p", "text": "The vision of Obadiah.\nThis is what the Lord GOD says about Edom:\nWe have heard a message from the LORD,\nand an envoy has been sent among the nations:\n“Rise up! Let us rise up against it for battle!”", "notes": ["Edom, the people of Esau, lived in the mountains southeast of the Dead Sea. Verses 1–4 stand almost the same in Jeremiah 49:14–16."]},
+  {"number": 2, "start": "q", "text": "“Look, I make you small among the nations;\nyou are utterly despised.", "god": [[0, 68]]},
+  {"number": 3, "start": "l", "text": "The pride of your heart has deceived you,\nyou who live in the clefts of the rock,\nwhose dwelling is on high,\nwho say in your heart,\n‘Who will bring me down to the ground?’", "god": [[0, 171]]},
+  {"number": 4, "start": "l", "text": "Though you soar as high as the eagle\nand though you set your nest among the stars,\nfrom there I will bring you down,” declares the LORD.", "god": [[0, 117]]},
+  {"number": 5, "start": "q", "text": "“If thieves came to you,\nif robbers by night –\nhow you are destroyed! –\nwould they not steal only until they had enough?\nIf grape gatherers came to you,\nwould they not leave gleanings?", "god": [[0, 184]]},
+  {"number": 6, "start": "l", "text": "How Esau is ransacked,\nhow his hidden treasures are searched out!", "god": [[0, 65]]},
+  {"number": 7, "start": "l", "text": "To the border all your allies drive you.\nYour friends deceive you\nand overpower you.\nThose who eat your bread set a trap under you.\nThere is no understanding in him.", "god": [[0, 165]]},
+  {"number": 8, "start": "l", "text": "On that day,” declares the LORD,\n“will I not make the wise vanish from Edom\nand understanding from Mount Esau?", "god": [[0, 13], [33, 110]]},
+  {"number": 9, "start": "l", "text": "And your mighty warriors, Teman, will be dismayed,\nso that everyone from Mount Esau\nwill be cut off by slaughter.", "god": [[0, 113]]},
+  {"number": 10, "start": "q", "text": "Because of the violence against your brother Jacob\nshame will cover you,\nand you will be cut off forever.", "god": [[0, 105]], "notes": ["Esau (Edom) and Jacob (Israel) were brothers, see Genesis 25:24–26."]},
+  {"number": 11, "start": "l", "text": "On the day you stood aloof,\non the day strangers carried off his wealth,\nwhen foreigners entered his gates\nand cast lots for Jerusalem,\nyou too were like one of them.", "god": [[0, 166]], "notes": ["Probably 587/586 BC, when the Babylonians destroyed Jerusalem."]},
+  {"number": 12, "start": "l", "text": "But do not gloat over the day of your brother,\non the day of his misfortune!\nAnd do not rejoice over the people of Judah\non the day of their ruin!\nAnd do not open your mouth wide\non the day of distress!", "god": [[0, 202]], "notes": ["Obadiah speaks as if it were happening now: this is how Edom should not have acted."]},
+  {"number": 13, "start": "l", "text": "Do not enter the gate of my people\non the day of their disaster!\nDo not gloat, you too, over his misery\non the day of his disaster!\nAnd do not reach out for his wealth\non the day of his disaster!", "god": [[0, 195]]},
+  {"number": 14, "start": "l", "text": "And do not stand at the crossroads\nto cut down his fugitives!\nAnd do not hand over his survivors\non the day of distress!", "god": [[0, 120]]},
+  {"number": 15, "start": "q", "text": "For the day of the LORD is near\nupon all the nations.\nAs you have done, it will be done to you.\nWhat you have done will return on your own head.", "god": [[0, 144]]},
+  {"number": 16, "start": "l", "text": "For as you have drunk\non my holy mountain,\nso all the nations will drink continually.\nThey will drink and gulp down\nand be as though they had never been.", "god": [[0, 153]], "notes": ["The cup of wrath is meant, see Jeremiah 25:15–28."]},
+  {"number": 17, "start": "q", "text": "But on Mount Zion there will be escape,\nand it will be holy.\nAnd the house of Jacob\nwill take possession of their own possessions.", "god": [[0, 130]]},
+  {"number": 18, "start": "l", "text": "The house of Jacob will be a fire,\nthe house of Joseph a flame,\nand the house of Esau stubble.\nThey will set them on fire and devour them,\nand there will be no survivor\nof the house of Esau,”\nfor the LORD has spoken.", "god": [[0, 191]]},
+  {"number": 19, "start": "q", "text": "Those of the Negev will take possession of Mount Esau,\nand those of the western foothills the land of the Philistines.\nThey will take possession of the territory of Ephraim\nand the territory of Samaria,\nand Benjamin will possess Gilead."},
+  {"number": 20, "start": "l", "text": "And the exiles of this army of the Israelites\nwho are among the Canaanites as far as Zarephath,\nand the exiles of Jerusalem who are in Sepharad\nwill take possession of the towns of the Negev.", "notes": ["Zarephath lies on the coast near Sidon, see 1 Kings 17:9. Sepharad is probably Sardis in Asia Minor."]},
+  {"number": 21, "start": "l", "text": "Then deliverers will go up on Mount Zion\nto judge Mount Esau,\nand the kingship will belong to the LORD."}
+]}
+]
+}

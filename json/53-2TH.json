@@ -1,0 +1,60 @@
+{
+"id": "2TH",
+"name": "2 Thessalonians",
+"language": "en",
+"chapters": [
+{"number": 1, "verses": [
+  {"number": 1, "start": "p", "text": "Paul, Silvanus, and Timothy, to the church of the Thessalonians in God our Father and the Lord Jesus Christ:"},
+  {"number": 2, "start": "", "text": "grace to you and peace from God our Father and the Lord Jesus Christ!"},
+  {"number": 3, "start": "p", "text": "We ought always to thank God for you, brothers, as is fitting, because your faith is growing abundantly, and the love of each one of you all for one another is increasing."},
+  {"number": 4, "start": "", "text": "Therefore we ourselves boast about you in the churches of God: about your endurance and faith in all your persecutions and troubles that you are bearing."},
+  {"number": 5, "start": "", "text": "This is a sign of the righteous judgment of God: that you may be considered worthy of the kingdom of God, for which you are also suffering."},
+  {"number": 6, "start": "", "text": "For indeed it is just in the sight of God to repay with trouble those who trouble you,"},
+  {"number": 7, "start": "", "text": "and to give relief to you who are troubled, together with us, when the Lord Jesus is revealed from heaven with his mighty angels"},
+  {"number": 8, "start": "", "text": "in flaming fire, bringing punishment on those who do not know God and on those who do not obey the good news of our Lord Jesus Christ."},
+  {"number": 9, "start": "", "text": "They will pay the penalty of eternal destruction, away from the face of the Lord and from the glory of his strength,", "notes": ["Compare Isaiah 2:10."]},
+  {"number": 10, "start": "", "text": "when he comes on that day to be glorified in his saints and to be marveled at among all who believe; for our testimony to you was believed."},
+  {"number": 11, "start": "", "text": "To this end we also always pray for you, that our God may consider you worthy of his calling and may bring to completion every good desire and work of faith with power."},
+  {"number": 12, "start": "", "text": "In this way the name of our Lord Jesus Christ will be glorified in you, and you in him, according to the grace of our God and the Lord Jesus Christ."}
+]},
+{"number": 2, "verses": [
+  {"number": 1, "start": "p", "text": "Now concerning the coming of our Lord Jesus Christ and our being gathered together to him, we ask you, brothers,"},
+  {"number": 2, "start": "", "text": "not to be quickly shaken in your minds or alarmed, either by a spirit or by a word or by a letter that claims to be from us, saying that the day of Christ has already come!", "notes": ["The oldest manuscripts have “the day of the Lord.”"]},
+  {"number": 3, "start": "", "text": "Let no one deceive you in any way! For that day will not come unless the rebellion comes first and the man of sin is revealed, the son of destruction.", "notes": ["The oldest manuscripts have “the man of lawlessness.”"]},
+  {"number": 4, "start": "", "text": "He opposes and exalts himself above everything that is called god or is worshiped, so that he sits down in the temple of God as God, proclaiming that he himself is God.", "notes": ["Compare Daniel 11:36."]},
+  {"number": 5, "start": "", "text": "Do you not remember that when I was still with you I told you these things?"},
+  {"number": 6, "start": "", "text": "And now you know what is holding him back, so that he may be revealed in his own time."},
+  {"number": 7, "start": "", "text": "For the mystery of lawlessness is already at work; only, the one who now holds it back must first be out of the way."},
+  {"number": 8, "start": "", "text": "And then the lawless one will be revealed, whom the Lord will consume with the breath of his mouth and destroy by the appearing of his coming.", "notes": ["Compare Isaiah 11:4."]},
+  {"number": 9, "start": "", "text": "The coming of that man is the work of Satan, with all power and signs and wonders of falsehood"},
+  {"number": 10, "start": "", "text": "and with every unrighteous deceit among those who are perishing, because they did not accept the love of the truth so as to be saved."},
+  {"number": 11, "start": "", "text": "And for this reason God sends them a powerful delusion, so that they believe the lie."},
+  {"number": 12, "start": "", "text": "In this way all will be judged who did not believe the truth but took pleasure in unrighteousness."},
+  {"number": 13, "start": "p", "text": "But we ought always to thank God for you, brothers loved by the Lord, because God chose you from the beginning for salvation through being made holy by the Spirit and through faith in the truth."},
+  {"number": 14, "start": "", "text": "To this he called you through our good news, so that you might obtain the glory of our Lord Jesus Christ."},
+  {"number": 15, "start": "", "text": "So then, brothers, stand firm and hold to the traditions that you were taught, whether by word or by our letter!"},
+  {"number": 16, "start": "", "text": "Now may our Lord Jesus Christ himself, and our God and Father, who loved us and by grace gave us eternal comfort and good hope,"},
+  {"number": 17, "start": "", "text": "encourage your hearts and strengthen you in every good word and work!"}
+]},
+{"number": 3, "verses": [
+  {"number": 1, "start": "p", "text": "Finally, pray for us, brothers, that the word of the Lord may run swiftly and be honored, just as it was also among you,"},
+  {"number": 2, "start": "", "text": "and that we may be rescued from wicked and evil people! For not all have faith."},
+  {"number": 3, "start": "", "text": "But the Lord is faithful; he will strengthen you and guard you from the evil one."},
+  {"number": 4, "start": "", "text": "And we trust in the Lord about you that you are doing, and will also keep doing, what we instruct you."},
+  {"number": 5, "start": "", "text": "And may the Lord direct your hearts to the love of God and to the endurance of Christ!"},
+  {"number": 6, "start": "p", "text": "Now we command you, brothers, in the name of our Lord Jesus Christ, to keep away from every brother who walks in disorder and not according to the tradition that he received from us!"},
+  {"number": 7, "start": "", "text": "For you yourselves know how you ought to imitate us: we did not live in disorder among you"},
+  {"number": 8, "start": "", "text": "nor did we eat anyone’s bread without paying; instead we worked night and day in labor and toil, so as not to be a burden to any of you."},
+  {"number": 9, "start": "", "text": "Not that we do not have the right, but in order to give you an example in ourselves, so that you would imitate us."},
+  {"number": 10, "start": "", "text": "For even when we were with you, we gave you this command: if anyone is not willing to work, he should not eat either!"},
+  {"number": 11, "start": "", "text": "For we hear that some among you are living in disorder, not busy but busybodies.", "notes": ["A play on words in Greek: not ergazomenous (“working”) but periergazomenous (“meddling”)."]},
+  {"number": 12, "start": "", "text": "Now such people we command and urge through our Lord Jesus Christ to work quietly and eat their own bread."},
+  {"number": 13, "start": "", "text": "But you, brothers, do not grow tired of doing good!"},
+  {"number": 14, "start": "", "text": "But if anyone does not obey our word in this letter, take note of him and do not associate with him, so that he may be ashamed!"},
+  {"number": 15, "start": "", "text": "Yet do not regard him as an enemy, but admonish him as a brother!"},
+  {"number": 16, "start": "p", "text": "Now may the Lord of peace himself give you peace at all times and in every way! The Lord be with all of you!"},
+  {"number": 17, "start": "", "text": "The greeting is in my own hand: Paul. This is the sign in every letter; this is how I write.", "notes": ["Paul usually dictated his letters and added a greeting in his own handwriting at the end."]},
+  {"number": 18, "start": "", "text": "The grace of our Lord Jesus Christ be with you all! Amen.", "notes": ["In later manuscripts this stands below the letter: “To the Thessalonians, the second. Written from Athens.”"]}
+]}
+]
+}

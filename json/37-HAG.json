@@ -1,0 +1,49 @@
+{
+"id": "HAG",
+"name": "Haggai",
+"language": "en",
+"chapters": [
+{"number": 1, "verses": [
+  {"number": 1, "start": "p", "text": "In the second year of King Darius, on the first day of the sixth month, the word of the LORD came through the prophet Haggai to Zerubbabel son of Shealtiel, governor of Judah, and to the high priest Joshua son of Jehozadak:", "notes": ["That was in August 520 BC. The Jews had come back from Babylon, but the temple still lay in ruins, see Ezra 4–5. In the book of Ezra Joshua is called “Jeshua.”"]},
+  {"number": 2, "start": "", "text": "This is what the LORD of Armies says: “This people says, ‘The time has not come, the time to rebuild the house of the LORD.’”", "god": [[38, 125]]},
+  {"number": 3, "start": "", "text": "Then the word of the LORD came through the prophet Haggai:"},
+  {"number": 4, "start": "", "text": "“Is it a time for you yourselves to live in your paneled houses while this house lies in ruins?”", "god": [[0, 96]]},
+  {"number": 5, "start": "", "text": "Now this is what the LORD of Armies says: “Give careful thought to your ways!", "god": [[42, 77]], "notes": ["Literally: “Set your heart on your ways!”"]},
+  {"number": 6, "start": "", "text": "You have sown much and brought in little. You eat but are not satisfied. You drink but never have your fill. You put on clothes but no one is warm. And whoever earns wages earns them to put them into a bag with holes.”", "god": [[0, 218]]},
+  {"number": 7, "start": "", "text": "This is what the LORD of Armies says: “Give careful thought to your ways!", "god": [[38, 73]]},
+  {"number": 8, "start": "", "text": "Go up into the hills, bring wood, and build the house! Then I will take pleasure in it and be glorified,” says the LORD.", "god": [[0, 105]]},
+  {"number": 9, "start": "", "text": "“You looked for much, and look, it came to little. And when you brought it home, I blew it away. Because of what?” declares the LORD of Armies. “Because of my house, which lies in ruins while each of you runs for his own house.", "god": [[0, 114], [144, 227]]},
+  {"number": 10, "start": "", "text": "Therefore the heavens above you have withheld the dew, and the earth has withheld its produce.", "god": [[0, 94]]},
+  {"number": 11, "start": "", "text": "I have called for a drought on the land and on the hills, on the grain, on the new wine, and on the oil, on whatever the ground brings forth, on people and on livestock, and on all the work of your hands.”", "god": [[0, 205]], "notes": ["A play on words: because the house lies “in ruins” (charev), the “drought” (chorev) comes."]},
+  {"number": 12, "start": "p", "text": "Then Zerubbabel son of Shealtiel, the high priest Joshua son of Jehozadak, and all the remnant of the people listened to the voice of the LORD their God and to the words of the prophet Haggai, as the LORD their God had sent him. And the people feared the LORD."},
+  {"number": 13, "start": "", "text": "And Haggai, the messenger of the LORD, spoke to the people with the message of the LORD, saying, “I am with you,” declares the LORD.", "god": [[97, 113]]},
+  {"number": 14, "start": "", "text": "And the LORD stirred up the spirit of Zerubbabel son of Shealtiel, governor of Judah, and the spirit of the high priest Joshua son of Jehozadak, and the spirit of all the remnant of the people. They came and began work on the house of the LORD of Armies, their God,"},
+  {"number": 15, "start": "", "text": "on the twenty-fourth day of the sixth month, in the second year of King Darius."}
+]},
+{"number": 2, "verses": [
+  {"number": 1, "start": "p", "text": "On the twenty-first day of the seventh month the word of the LORD came through the prophet Haggai:", "notes": ["That was the last day of the Festival of Shelters, in October 520 BC."]},
+  {"number": 2, "start": "", "text": "“Speak now to Zerubbabel son of Shealtiel, governor of Judah, and to the high priest Joshua son of Jehozadak, and to the remnant of the people, and say:", "god": [[0, 152]]},
+  {"number": 3, "start": "", "text": "Who is left among you who saw this house in its former glory? And how do you see it now? Is it not like nothing in your eyes?", "god": [[0, 125]]},
+  {"number": 4, "start": "", "text": "But now be strong, Zerubbabel,” declares the LORD, “and be strong, Joshua son of Jehozadak, high priest, and be strong, all you people of the land,” declares the LORD, “and work! For I am with you,” declares the LORD of Armies.", "god": [[0, 31], [51, 148], [168, 198]]},
+  {"number": 5, "start": "", "text": "“The word that I covenanted with you when you came out of Egypt, and my Spirit, remain in your midst. Do not be afraid!”", "god": [[0, 120]]},
+  {"number": 6, "start": "", "text": "For this is what the LORD of Armies says: “Once more, in a little while, I will shake the heavens and the earth, the sea and the dry land.", "god": [[42, 138]], "notes": ["See Hebrews 12:26–27."]},
+  {"number": 7, "start": "", "text": "I will shake all the nations, and the treasures of all the nations will come in, and I will fill this house with glory,” says the LORD of Armies.", "god": [[0, 120]], "notes": ["Literally: “the precious thing of all the nations.” In former times people translated: “the desired one of all nations will come,” and thought of the Messiah."]},
+  {"number": 8, "start": "", "text": "“The silver is mine, and the gold is mine,” declares the LORD of Armies.", "god": [[0, 43]]},
+  {"number": 9, "start": "", "text": "“The latter glory of this house will be greater than the former,” says the LORD of Armies. “And in this place I will give peace,” declares the LORD of Armies.", "god": [[0, 65], [91, 129]]},
+  {"number": 10, "start": "p", "text": "On the twenty-fourth day of the ninth month, in the second year of Darius, the word of the LORD came to the prophet Haggai:", "notes": ["That was in December 520 BC."]},
+  {"number": 11, "start": "", "text": "This is what the LORD of Armies says: “Ask the priests for a ruling and say,", "god": [[38, 76]]},
+  {"number": 12, "start": "", "text": "‘If someone carries holy meat in the fold of his garment and with his fold touches bread or stew or wine or oil or any other food, does it become holy?’” The priests answered and said, “No.”", "god": [[0, 153]]},
+  {"number": 13, "start": "", "text": "Then Haggai said, “If someone who is unclean from a dead body touches any of these, does it become unclean?” The priests answered and said, “It becomes unclean.”"},
+  {"number": 14, "start": "", "text": "Haggai answered and said, “So is this people, and so is this nation before me,” declares the LORD, “and so is every work of their hands; and what they offer there is unclean.", "god": [[26, 79], [99, 174]]},
+  {"number": 15, "start": "", "text": "But now, please give thought to what happens from this day on and what was before: Before stone was laid on stone in the temple of the LORD,", "god": [[0, 140]]},
+  {"number": 16, "start": "", "text": "how did you fare? When someone came to a heap of twenty measures, there were ten. When someone came to the wine vat to draw out fifty jars, there were twenty.", "god": [[0, 158]]},
+  {"number": 17, "start": "", "text": "I struck you with blight and with mildew and with hail, all the work of your hands. Yet you did not return to me,” declares the LORD.", "god": [[0, 114]], "notes": ["Compare Amos 4:9."]},
+  {"number": 18, "start": "", "text": "“Please give thought to what happens from this day onward, from the twenty-fourth day of the ninth month, from the day when the foundation of the temple of the LORD was laid. Give thought to it!", "god": [[0, 194]]},
+  {"number": 19, "start": "", "text": "Is the seed still in the barn? Even the vine, the fig tree, the pomegranate, and the olive tree have borne nothing. But from this day on I will bless you.”", "god": [[0, 155]]},
+  {"number": 20, "start": "p", "text": "And the word of the LORD came a second time to Haggai, on the twenty-fourth day of the month:"},
+  {"number": 21, "start": "", "text": "“Say to Zerubbabel, the governor of Judah: I am about to shake the heavens and the earth.", "god": [[0, 89]]},
+  {"number": 22, "start": "", "text": "I will overthrow the throne of kingdoms and destroy the power of the kingdoms of the nations. I will overthrow the chariots and their riders. Horses and their riders will go down, each by the sword of his brother.", "god": [[0, 213]]},
+  {"number": 23, "start": "", "text": "On that day,” declares the LORD of Armies, “I will take you, Zerubbabel son of Shealtiel, my servant,” declares the LORD, “and make you like a signet ring. For I have chosen you,” declares the LORD of Armies.", "god": [[0, 13], [43, 102], [122, 179]], "notes": ["From Zerubbabel’s grandfather Jehoiachin God had pulled off the signet ring, see Jeremiah 22:24. Zerubbabel stands in the family records of Jesus, see Matthew 1:12–13 and Luke 3:27."]}
+]}
+]
+}
