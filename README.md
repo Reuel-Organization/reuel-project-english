@@ -47,9 +47,13 @@ Verses are counted as in most English Bibles. Where the Hebrew Bible counts diff
 
 God's name, the four letters YHWH, is written "the LORD", as in most English Bibles.
 
-## Found a mistake?
+## Found a mistake? Have a better idea?
 
 Please [open an issue](https://github.com/Reuel-Organization/reuel-project-english/issues) with the verse, what is wrong and, if you can, why: which original word, which dictionary or which other translation. Suggestions from people who read Hebrew or Greek are especially welcome.
+
+If you know your way around GitHub, you can also open a pull request with your wording in [`aligned/`](aligned); the other files are made from it.
+
+Nobody but the owner of this project can change the text here. Every suggestion is looked at first, and only what the owner accepts goes in. Whatever you suggest falls under the same license as the rest.
 
 ## License
 
